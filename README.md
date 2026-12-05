@@ -1,3 +1,15 @@
+> [!WARNING]
+> **Archived.** This action runs Kexa v2 (TypeScript), which is no longer maintained.
+> Use **[kexa-io/kxn-action](https://github.com/kexa-io/kxn-action)**, the GitHub Action for [kxn](https://github.com/kexa-io/kxn), Kexa's current scanner:
+>
+> ```yaml
+> - uses: kexa-io/kxn-action@v1
+>   with:
+>     rules: ./rules
+>     provider: http
+>     provider-config: '{"URL":"https://example.com"}'
+> ```
+
 <div align="center" id="top">
   
 # Ready to Run Kexa Action (Open Source)
